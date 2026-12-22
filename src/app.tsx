@@ -1,7 +1,19 @@
+import Header from "./components/Header";
+import { SearchForm } from "./components/SearchForm";
+import WordResult from "./components/WordResult";
+import { usePersistentState } from "./hooks/usePersistentState";
+
 export default function App() {
+  const [word, setWord] = usePersistentState<string>('word', "");
+
   return (
-    <h1 className="p-8 text-3xl font-bold text-blue-600">
-      Tailwind funcionando
-    </h1>
+    <div className="flex items-center justify-center">
+      <main className="flex flex-col items-left justify-start p-4 sm:py-8 sm:max-w-3xl min-h-screen gap-4 w-full h-full">
+        <Header />
+
+        <SearchForm key={word} initialValue={word} onSearch={setWord} />
+        <WordResult  word={word} onSearch={setWord} />
+      </main>
+    </div>
   )
 }
