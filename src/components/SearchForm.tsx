@@ -2,10 +2,11 @@ import { useId, useState } from "react";
 
 type searchFormProps = {
     onSearch: (word: string) => void;
+    initialValue?: string;
 }
 
-export function SearchForm({ onSearch }: searchFormProps) {
-    const [text, setText] = useState('');
+export function SearchForm({ onSearch, initialValue }: searchFormProps) {
+    const [text, setText] = useState(initialValue ?? "");
     const [showError, setShowError] = useState(false);
 
     const id = useId();
