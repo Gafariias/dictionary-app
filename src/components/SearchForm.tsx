@@ -26,7 +26,7 @@ export function SearchForm({ onSearch, initialValue }: searchFormProps) {
         >
             <div
                 className={`flex items-center rounded-2xl border bg-surface transition-colors ${
-                    showError ? 'border-(--red-500)' : 'border-transparent focus-within:border-search'
+                    showError ? 'border-error' : 'border-transparent focus-within:border-search'
                 }`}
             >
                 <input
@@ -56,6 +56,9 @@ export function SearchForm({ onSearch, initialValue }: searchFormProps) {
                     </svg>
                 </button>
             </div>
+            <span className={`flex items-center transition-colors text-sm text-error ${
+                    showError ? "block" : 'hidden'
+            }`}>Whoops, can’t be empty…</span>
         </form>
     )
 }

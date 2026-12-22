@@ -57,6 +57,8 @@
   --text-highlight: var(--purple-500);
 
   --horizontal-line: var(--neutral-200);
+
+  --error: var(--red-500)
 }
 
 /* Dark theme */
@@ -77,6 +79,7 @@
   --text-highlight: var(--purple-500);
 
   --horizontal-line: var(--neutral-700);
+  --error: var(--red-500)
 }
 
 /* Exposes the theme variables as Tailwind classes */
@@ -95,6 +98,7 @@
   --color-text-highlight: var(--text-highlight);
 
   --color-horizontal-line: var(--horizontal-line);
+  --color-error: var(--error);
 }
 
 @layer base {
