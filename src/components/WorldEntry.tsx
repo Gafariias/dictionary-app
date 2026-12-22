@@ -21,7 +21,7 @@ export default function WorldEntry({entry, onSearch}: {entry: DictionaryEntry, o
               <MeaningSection key={index} meaning={meaning} onSearch={onSearch} />
             ))}
 
-            <hr className="border-1"/>
+            <hr className="border"/>
         </section>
     )
 }

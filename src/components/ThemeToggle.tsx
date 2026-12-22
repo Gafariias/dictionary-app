@@ -14,7 +14,7 @@ export function ThemeToggle() {
     >
       <span
         aria-hidden="true"
-        className="flex h-5 w-10 items-center rounded-full bg-theme px-[3px] transition-colors group-hover:bg-player group-aria-checked:bg-player motion-reduce:transition-none"
+        className="flex h-5 w-10 items-center rounded-full bg-theme px-0.75 transition-colors group-hover:bg-player group-aria-checked:bg-player motion-reduce:transition-none"
       >
         <span className="size-3.5 rounded-full bg-white transition-transform group-aria-checked:translate-x-5 motion-reduce:transition-none" />
       </span>
