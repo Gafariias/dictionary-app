@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { FONTS, useFont, type Font } from "../hooks/useFonts";
-import ArrowIcon from '../assets/arrow.svg?react';
+import ArrowIcon from '../assets/icons/icon-arrow-down.svg?react';
 
 const OPTIONS: Record<Font, { label: string; className: string }> = {
     sans: { label: 'Sans Serif', className: 'font-sans' },

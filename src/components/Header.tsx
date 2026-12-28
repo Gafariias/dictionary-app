@@ -1,4 +1,4 @@
-import BookIcon from '../assets/book.svg?react';
+import BookIcon from '../assets/icons/logo.svg?react';
 import { FontSelect } from './FontSelect';
 import { ThemeToggle } from './ThemeToggle';
 
